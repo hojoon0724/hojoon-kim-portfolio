@@ -136,7 +136,7 @@ function FlippablePage({
   );
 }
 
-export function EnsrqBarrelRollBrochure() {
+export function S06_EnsrqBarrelRollBrochure() {
   // pages continue rolling to the right
   // order
   // 16
@@ -265,8 +265,11 @@ export function EnsrqBarrelRollBrochure() {
   };
 
   return (
-    <div className="ensrq-barrel-roll-brochure-container relative mx-auto flex max-w-200 flex-col items-center">
-      <div ref={frameRef} className="brochure-frame relative h-120 w-[calc(100%-6rem)]">
+    <div className="ensrq-barrel-roll-brochure-container group relative mx-auto flex w-full max-w-200 flex-col items-center">
+      <div
+        ref={frameRef}
+        className="brochure-frame relative h-120 w-[calc(100%-6rem)]"
+      >
         <div
           className="brochure-pages-area absolute top-0 left-0 flex w-max flex-row"
           style={{
@@ -278,7 +281,10 @@ export function EnsrqBarrelRollBrochure() {
             visibility: frameWidth > 0 ? "visible" : "hidden",
           }}
         >
-          <div className="brochure-outside-page flex flex-row cursor-pointer" onClick={close}>
+          <div
+            className="brochure-outside-page flex cursor-pointer flex-row"
+            onClick={close}
+          >
             {Array.from({ length: foldIndex + 1 }, (_, i) => {
               if (i === 0) return null;
               return <BrochurePage key={i} src={insidePagePaths[i]} />;
@@ -295,15 +301,15 @@ export function EnsrqBarrelRollBrochure() {
           />
         </div>
       </div>
-      <div className="page-turn-indicators absolute inset-0 lg:opacity-0 hover:opacity-60 flex items-center justify-between">
+      <div className="page-turn-indicators pointer-events-none absolute inset-0 flex items-center justify-between">
         <div
-          className="close-indicator flex h-16 w-16 items-center justify-center cursor-pointer"
+          className={`close-indicator pointer-events-auto flex h-8 w-12 cursor-pointer items-center justify-center rounded-full border opacity-60 transition-opacity lg:opacity-0 ${foldIndex === 0 ? "pointer-events-none cursor-not-allowed group-hover:opacity-20" : "group-hover:opacity-60"}`}
           onClick={close}
         >
           &#9664;
         </div>
         <div
-          className="open-indicator flex h-16 w-16 items-center justify-center cursor-pointer"
+          className={`open-indicator pointer-events-auto flex h-8 w-12 cursor-pointer items-center justify-center rounded-full border opacity-60 transition-opacity lg:opacity-0 ${foldIndex === insidePagePaths.length - 1 ? "pointer-events-auto cursor-not-allowed group-hover:opacity-20" : "group-hover:opacity-60"}`}
           onClick={open}
         >
           &#9654;
