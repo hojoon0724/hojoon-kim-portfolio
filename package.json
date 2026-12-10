@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "preinstall": "npx only-allow pnpm",
     "generate:colors": "npx tsx scripts/generate-colors.ts",
     "generate:moindi-icons": "npx tsx scripts/moindi/generate-icon-sprite.ts",
     "csv-to-ts": "npx tsx scripts/rcnm/csv-to-ts.ts",
