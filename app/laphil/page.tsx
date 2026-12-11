@@ -1,4 +1,4 @@
-import { ProjectPageSnapContainer } from "@/components/4-organisms/ProjectPageSnapContainer";
+import { ProjectPageSnapContainer } from "@/components/4-organisms";
 
 export default function LaphilPage() {
   return (

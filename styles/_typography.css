@@ -3,6 +3,11 @@
   font-variation-settings: "wdth" 120;
 }
 
+@utility roboto-default {
+  font-family: "Roboto Flex", roboto, sans-serif;
+  font-variation-settings: normal;
+}
+
 @utility roboto-base {
   font-variation-settings: "wdth" 116;
 }
@@ -75,6 +80,5 @@ h4 {
 }
 
 h5 {
-  @apply roboto-narrow uppercase text-xs font-semibold md:text-sm tracking-wider;
+  @apply roboto-narrow text-xs font-semibold tracking-wider uppercase md:text-sm;
 }
-

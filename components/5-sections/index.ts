@@ -14,6 +14,12 @@ export * from "./2-rcnm/RcnmVisualIdentity";
 export * from "./3-ensrq/BookWithPageTurns";
 export * from "./3-ensrq/FrenchFoldSeasonPoster";
 export * from "./3-ensrq/S06_EnsrqBarrelRollBrochure";
+export * from "./4-homerower/HomeRowerDownload";
+export * from "./4-homerower/HomeRowerHowItWorks";
+export * from "./4-homerower/HomeRowerLayers";
+export * from "./4-homerower/HomeRowerMore";
+export * from "./4-homerower/HomeRowerNoConfig";
+export * from "./4-homerower/HomeRowerOverview";
 
 export * from "./About";
 export * from "./CaseStudyDev";

@@ -279,3 +279,15 @@
     translate: 0;
   }
 }
+
+/* a text cursor's blink. used by the HomeRower demo */
+@keyframes caret-blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  50.01%,
+  100% {
+    opacity: 0;
+  }
+}
